@@ -8,6 +8,7 @@ __pycache__/
 # Model cache & backups
 .hf_cache/
 ui_app_backup*.zip
+cloudflared.exe
 
 # Generated debug & diagnostic outputs
 debug_crops/
